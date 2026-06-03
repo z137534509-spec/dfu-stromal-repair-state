@@ -29,6 +29,7 @@ Focused HGF/MET and ligand-receptor analyses are included only as boundary analy
 - `figures/`: draft figure files copied from the submission package, including first-pass final-draft PNG/PDF files under `figures/final_drafts/`.
 - `manuscript/`: current manuscript draft in Markdown.
 - `tables/`: current manuscript table drafts.
+- `supplementary/`: supplementary table workbook and sheet index for reviewer-side checks.
 - `docs/`: data availability notes, analysis overview, and upload instructions.
 - `data_source_audit_20260603/downloads/`: placeholder for public raw data downloads. Large raw files are not tracked by git.
 
