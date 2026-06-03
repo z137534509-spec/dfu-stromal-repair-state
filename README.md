@@ -26,7 +26,7 @@ Focused HGF/MET and ligand-receptor analyses are included only as boundary analy
 
 - `analysis_scripts/`: Python scripts used for data parsing, scoring, sample-level testing, sensitivity analysis, and figure generation.
 - `results/`: processed result tables and current figure outputs from the validation workflow.
-- `figures/`: draft figure files copied from the submission package.
+- `figures/`: draft figure files copied from the submission package, including first-pass final-draft PNG/PDF files under `figures/final_drafts/`.
 - `manuscript/`: current manuscript draft in Markdown.
 - `tables/`: current manuscript table drafts.
 - `docs/`: data availability notes, analysis overview, and upload instructions.
@@ -74,4 +74,3 @@ Corresponding author: Sun Quan
 Department of Endocrinology, The Second Affiliated Hospital of Shaoyang University  
 Email: quansun.md@outlook.com  
 ORCID: 0009-0006-2931-5462
-
