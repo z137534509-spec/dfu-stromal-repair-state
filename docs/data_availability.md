@@ -1,6 +1,7 @@
 # Data Availability
 
 All primary datasets used in the manuscript are public.
+This repository archives the processed results, manuscript draft files, first-pass figure drafts, and supplementary table workbook used for pre-submission reproducibility checks.
 
 ## Primary cohorts
 
@@ -20,5 +21,4 @@ Large raw or supplementary files are not stored in this git repository. To rerun
 data_source_audit_20260603/downloads/
 ```
 
-The processed result tables used for manuscript drafting are stored under `results/`.
-
+The processed result tables used for manuscript drafting are stored under `results/`. The reviewer-facing supplementary table workbook is stored under `supplementary/`.

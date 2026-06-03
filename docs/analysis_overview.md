@@ -22,8 +22,8 @@ Does DFU healing show a reproducible fibroblast/stromal active repair-remodeling
 - `results/meta_sensitivity_20260603/random_gene_set_control_summary.csv`: expression/variance-matched random gene-set controls.
 - `results/hard_evidence_validation_20260603/`: additional robustness summaries.
 - `results/niche_axis_validation_20260603/`: focused niche and ligand-receptor boundary analyses.
+- `supplementary/Supplementary_Tables_DFU_stromal_repair_state.xlsx`: reviewer-facing workbook collecting sample-level scores, effect-size summaries, robustness checks, random controls, scoring-method checks, and ligand-receptor boundary summaries.
 
 ## Claim boundary
 
 The analysis supports a reproducible transcriptomic association and stromal repair-state hypothesis. It does not prove causality, establish a therapeutic target, or validate a prospective clinical prediction model.
-
