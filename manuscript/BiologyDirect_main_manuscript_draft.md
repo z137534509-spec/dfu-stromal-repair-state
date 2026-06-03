@@ -72,7 +72,7 @@ Dataset characteristics and evidence roles are summarized in Table 1.
 
 For each scRNA-seq dataset, available processed expression matrices and metadata were analyzed using a consistent downstream strategy. Cells were grouped by sample or donor, outcome category, and broad cell identity. Fibroblast/stromal compartments were defined using marker-supported annotations available in the source datasets and curated stromal marker logic [4,5,9]. Because the central claim concerns stromal state rather than definitive discovery of a new fibroblast subtype, we use the term "marker-inferred fibroblast/stromal compartment" throughout the manuscript.
 
-For sample-level analyses, gene expression signals were summarized within the fibroblast/stromal compartment using pseudobulk or module-score approaches. This reduced the risk of cell-level pseudoreplication and aligned the statistical unit with the biological sample.
+For sample-level analyses, gene expression signals were summarized within the fibroblast/stromal compartment using pseudobulk or module-score approaches [10]. This reduced the risk of cell-level pseudoreplication and aligned the statistical unit with the biological sample.
 
 ### 2.4 Stromal repair-remodeling and homeostatic/quiescent-like scoring
 
