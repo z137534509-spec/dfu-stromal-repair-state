@@ -80,11 +80,15 @@ We evaluated marker-panel-defined stromal programs representing active repair re
 
 For each sample, we calculated active repair-remodeling score, homeostatic/quiescent-like score, and active-minus-homeostatic balance. Where state assignment was possible, we also calculated the relative fraction of stromal cells assigned to active repair-remodeling and homeostatic/quiescent-like states.
 
+Sample-level stromal scores, group-level score statistics, and stromal state-fraction statistics are provided in Supplementary Tables S1, S2, and S3.
+
 ### 2.5 Consensus stromal signature derivation
 
 A consensus stromal signature was derived from fibroblast/stromal pseudobulk contrasts across the two scRNA-seq cohorts. Genes were prioritized by consistent direction across healing versus non-healing comparisons, and technical or poorly covered genes were filtered. The external bulk cohort GSE134431 was not used for gene selection.
 
 The consensus signature was scored as a balance between healing-associated and non-healing-associated stromal genes. We evaluated the signature using z-score-based scoring, outcome-only z-score normalization in the bulk cohort, and rank-based scoring as a non-parametric sensitivity analysis.
+
+Single-cell signature scores, external bulk signature scores, and bulk outcome-group statistics are provided in Supplementary Tables S4, S5, and S6.
 
 ### 2.6 External bulk transcriptomic validation
 
@@ -96,19 +100,25 @@ For key sample-level readouts, we calculated Hedges g with 95% confidence interv
 
 Multiple testing was controlled using false-discovery-rate correction across the main effect-size summaries [11].
 
+The full effect-size and meta-analysis table is provided in Supplementary Table S7.
+
 ### 2.8 Permutation testing, leave-one-out stability, and random gene-set controls
 
 Exact or permutation-based tests were used for group comparisons where sample size was limited. Leave-one-sample or leave-one-dataset stability checks were used to determine whether the direction of the stromal signature was robust to removal of individual samples or datasets.
 
 To assess whether the consensus stromal signature was driven by a small number of large genes, we repeated signature scoring after removing the top 15 genes in each signature direction. To test whether the observed signal could be reproduced by arbitrary genes with similar expression properties, we generated 1000 expression/variance-bin matched random gene sets for each scoring context. The observed signature difference was compared with the random null distribution, and empirical p values were calculated as the proportion of random gene sets with a difference equal to or greater than the observed difference.
 
+Top-gene removal, random gene-set controls, and alternative scoring-method sensitivity analyses are provided in Supplementary Tables S8, S9, and S10.
+
 ### 2.9 Focused ligand-receptor and HGF/MET boundary analyses
 
 Focused ligand-receptor analyses were performed to evaluate whether a stable niche-axis mechanism could explain the stromal healing signal. HGF/MET was assessed because of its biological relevance to tissue repair and prior candidate-target interest. However, directionality and significance were not stable across cohorts. Therefore, HGF/MET and ligand-receptor analyses were used to define the boundary of current evidence rather than to support a primary mechanistic claim.
 
+The focused ligand-receptor and HGF/MET boundary summary is provided in Supplementary Table S11.
+
 ### 2.10 Statistical analysis
 
-Analyses were performed in Python and R using custom scripts and standard statistical libraries. Group differences were assessed using sample-level permutation or non-parametric procedures as appropriate for small sample sizes. Effect sizes were summarized as Hedges g. Cliff's delta was calculated where useful for non-parametric interpretation. FDR correction was applied across predefined result families. Exact software versions and scripts will be provided in the final code repository.
+Analyses were performed in Python and R using custom scripts and standard statistical libraries. Group differences were assessed using sample-level permutation or non-parametric procedures as appropriate for small sample sizes. Effect sizes were summarized as Hedges g. Cliff's delta was calculated where useful for non-parametric interpretation. FDR correction was applied across predefined result families. Analysis scripts and processed result tables are available in the public reproducibility repository listed under Availability of data and materials.
 
 ## 3. Results
 
@@ -122,27 +132,27 @@ This design allowed us to test three linked questions. First, does a healing-ass
 
 In both scRNA-seq cohorts, healing samples showed higher active repair-remodeling stromal scores than non-healing samples (Fig. 2). The same pattern was observed when active repair-remodeling signal was summarized as active-minus-homeostatic balance (Fig. 3). Conversely, homeostatic/quiescent-like stromal scores were relatively higher in non-healing samples.
 
-Effect-size summaries supported a consistent direction across cohorts. The active repair-remodeling score showed a pooled Hedges g of 1.739 (95% CI 0.754 to 2.724; meta p = 5.38e-4; FDR = 1.62e-3; k = 2). Active-minus-homeostatic balance showed a pooled Hedges g of 2.071 (95% CI 1.008 to 3.133; meta p = 1.33e-4; FDR = 7.34e-4; k = 2). Homeostatic/quiescent-like score showed an inverse association with healing, with a pooled Hedges g of -1.906 (95% CI -3.196 to -0.616; meta p = 0.00378; FDR = 0.00567; k = 2).
+Effect-size summaries supported a consistent direction across cohorts (Table 2; Supplementary Table S7). The active repair-remodeling score showed a pooled Hedges g of 1.739 (95% CI 0.754 to 2.724; meta p = 5.38e-4; FDR = 1.62e-3; k = 2). Active-minus-homeostatic balance showed a pooled Hedges g of 2.071 (95% CI 1.008 to 3.133; meta p = 1.33e-4; FDR = 7.34e-4; k = 2). Homeostatic/quiescent-like score showed an inverse association with healing, with a pooled Hedges g of -1.906 (95% CI -3.196 to -0.616; meta p = 0.00378; FDR = 0.00567; k = 2).
 
-State-fraction analyses supported the same model. Active repair-remodeling stromal fraction was higher in healing samples (pooled Hedges g = 1.379; 95% CI 0.457 to 2.301; meta p = 0.00338; FDR = 0.00564; k = 2), whereas homeostatic/quiescent-like stromal fraction was lower in healing samples (pooled Hedges g = -1.653; 95% CI -2.614 to -0.692; meta p = 7.47e-4; FDR = 0.00187; k = 2).
+State-fraction analyses supported the same model (Supplementary Tables S1, S2, and S3). Active repair-remodeling stromal fraction was higher in healing samples (pooled Hedges g = 1.379; 95% CI 0.457 to 2.301; meta p = 0.00338; FDR = 0.00564; k = 2), whereas homeostatic/quiescent-like stromal fraction was lower in healing samples (pooled Hedges g = -1.653; 95% CI -2.614 to -0.692; meta p = 7.47e-4; FDR = 0.00187; k = 2).
 
 ### 3.3 A single-cell-derived stromal signature was detectable in an external bulk healing cohort
 
 To test whether the stromal state signal was portable beyond single-cell data, we derived a consensus stromal signature from fibroblast/stromal pseudobulk contrasts in the two scRNA-seq cohorts and applied it to the independent bulk dataset GSE134431 (Fig. 4). GSE134431 was not used to select signature genes.
 
-The consensus stromal signature balance was higher in healing samples across the single-cell and bulk validation contexts. In GSE231643, the signature balance difference was 2.970 with permutation p = 0.01786. In GSE165816, the difference was 2.324 with permutation p = 0.00350. In GSE134431, the bulk signature balance difference was 0.878 with permutation p = 0.04196 and Cliff's delta = 0.619. Outcome-only z-score sensitivity in GSE134431 gave a similar result, with difference = 0.846, p = 0.04021, and leave-one-out direction preserved in 13 of 13 tests.
+The consensus stromal signature balance was higher in healing samples across the single-cell and bulk validation contexts (Supplementary Tables S4, S5, and S6). In GSE231643, the signature balance difference was 2.970 with permutation p = 0.01786. In GSE165816, the difference was 2.324 with permutation p = 0.00350. In GSE134431, the bulk signature balance difference was 0.878 with permutation p = 0.04196 and Cliff's delta = 0.619. Outcome-only z-score sensitivity in GSE134431 gave a similar result, with difference = 0.846, p = 0.04021, and leave-one-out direction preserved in 13 of 13 tests.
 
 Across all three cohorts, the consensus stromal signature balance showed a pooled Hedges g of 1.745 (95% CI 0.960 to 2.529; meta p = 1.30e-5; FDR = 1.94e-4; k = 3). These data suggest that the stromal repair-state signal was not restricted to the single-cell discovery context and could be detected in an independent tissue-level outcome cohort.
 
 ### 3.4 Top-gene removal and rank-based scoring supported signature-level robustness
 
-We next tested whether the consensus stromal signature was dominated by the largest individual genes. After removing the top 15 healer-enriched and top 15 non-healer-enriched genes, z-mean signature balance remained positive in all tested contexts (Fig. 5). The top-gene removal differences were 2.814 in GSE231643 (p = 0.01786; Cliff's delta = 1.000; leave-one-out direction 8 of 8), 2.271 in GSE165816 (p = 0.002997; Cliff's delta = 0.867; leave-one-out direction 14 of 14), 0.766 in GSE134431 all-sample z scoring (p = 0.03438; Cliff's delta = 0.667; leave-one-out direction 13 of 13), and 0.727 in GSE134431 outcome-only z scoring (p = 0.04487; Cliff's delta = 0.714; leave-one-out direction 13 of 13).
+We next tested whether the consensus stromal signature was dominated by the largest individual genes. After removing the top 15 healer-enriched and top 15 non-healer-enriched genes, z-mean signature balance remained positive in all tested contexts (Fig. 5; Supplementary Table S8). The top-gene removal differences were 2.814 in GSE231643 (p = 0.01786; Cliff's delta = 1.000; leave-one-out direction 8 of 8), 2.271 in GSE165816 (p = 0.002997; Cliff's delta = 0.867; leave-one-out direction 14 of 14), 0.766 in GSE134431 all-sample z scoring (p = 0.03438; Cliff's delta = 0.667; leave-one-out direction 13 of 13), and 0.727 in GSE134431 outcome-only z scoring (p = 0.04487; Cliff's delta = 0.714; leave-one-out direction 13 of 13).
 
-Rank-based scoring provided an additional non-parametric sensitivity analysis. The full rank-balance score remained positive in GSE231643 (difference = 0.395; p = 0.01786), GSE165816 (difference = 0.269; p = 0.003996), and GSE134431 outcome-only scoring (difference = 0.132; p = 0.05128). The bulk rank-based result was borderline by p value, but its direction and effect size were consistent with the z-score-based analysis.
+Rank-based scoring provided an additional non-parametric sensitivity analysis (Supplementary Table S10). The full rank-balance score remained positive in GSE231643 (difference = 0.395; p = 0.01786), GSE165816 (difference = 0.269; p = 0.003996), and GSE134431 outcome-only scoring (difference = 0.132; p = 0.05128). The bulk rank-based result was borderline by p value, but its direction and effect size were consistent with the z-score-based analysis.
 
 ### 3.5 Expression/variance-matched random gene-set controls argued against a random signature artifact
 
-To determine whether similar expression properties could generate comparable group differences by chance, we performed expression/variance-bin matched random gene-set controls. In each cohort or scoring context, 1000 random matched gene sets were generated and compared with the observed stromal signature difference (Fig. 5).
+To determine whether similar expression properties could generate comparable group differences by chance, we performed expression/variance-bin matched random gene-set controls. In each cohort or scoring context, 1000 random matched gene sets were generated and compared with the observed stromal signature difference (Fig. 5; Supplementary Table S9).
 
 The observed stromal signature exceeded the 99th percentile of matched random controls in all contexts. In GSE231643, the observed difference was 2.970 compared with a random 99th percentile of 0.731 (empirical p = 0.000999). In GSE165816, the observed difference was 2.324 compared with a random 99th percentile of 0.405 (empirical p = 0.000999). In GSE134431 all-sample z scoring, the observed difference was 0.878 compared with a random 99th percentile of 0.348 (empirical p = 0.000999). In GSE134431 outcome-only z scoring, the observed difference was 0.846 compared with a random 99th percentile of 0.441 (empirical p = 0.000999).
 
@@ -150,7 +160,7 @@ These findings support the interpretation that the stromal signature captured a 
 
 ### 3.6 HGF/MET and focused niche analyses did not support a stable primary mechanism
 
-Because HGF/MET signaling has plausible links to tissue repair, we evaluated it as a candidate niche-axis mechanism. However, the direction and significance of HGF/MET-related ligand-receptor evidence were not stable across scRNA-seq cohorts. Broader focused ligand-receptor analyses nominated candidate microenvironmental axes, but no axis met the threshold for a strong replicated mechanism after accounting for direction and multiple-testing concerns.
+Because HGF/MET signaling has plausible links to tissue repair, we evaluated it as a candidate niche-axis mechanism. However, the direction and significance of HGF/MET-related ligand-receptor evidence were not stable across scRNA-seq cohorts (Fig. 6; Supplementary Table S11). Broader focused ligand-receptor analyses nominated candidate microenvironmental axes, but no axis met the threshold for a strong replicated mechanism after accounting for direction and multiple-testing concerns.
 
 We therefore did not use HGF/MET as the main mechanistic explanation. Instead, these analyses define an important boundary: the current evidence supports a reproducible stromal repair-remodeling state associated with healing, but it does not establish a causal ligand-receptor mechanism or therapeutic target.
 
@@ -186,7 +196,7 @@ Not applicable.
 
 ### Availability of data and materials
 
-All datasets analyzed in this study are publicly available from the Gene Expression Omnibus or other public repositories under the accessions listed in Table 1. Analysis scripts, processed result files, and first-pass figure drafts are available at https://github.com/z137534509-spec/dfu-stromal-repair-state. An archived DOI may be added before submission if a Zenodo or equivalent release is created.
+All datasets analyzed in this study are publicly available from the Gene Expression Omnibus or other public repositories under the accessions listed in Table 1. Analysis scripts, processed result files, first-pass figure drafts, and the supplementary table workbook are available at https://github.com/z137534509-spec/dfu-stromal-repair-state. No new raw sequencing data were generated for this study.
 
 ### Competing interests
 
@@ -253,4 +263,26 @@ Working model in which healing DFU samples show active stromal repair-remodeling
 
 Table 1. Dataset characteristics and evidence roles.
 
+| Dataset/resource | Data type | Disease/context | Outcome or contrast used in this manuscript | Sample structure used in primary analysis | Evidence role | Boundary note |
+|---|---|---|---|---|---|---|
+| GSE231643 | scRNA-seq | Debrided DFU tissue | Healer vs non-healer | 8 samples: 5 healer and 3 non-healer | Single-cell stromal discovery and sample-level validation; consensus stromal signature scoring | Small sample size; donor/sample-level inference emphasized |
+| GSE165816 | scRNA-seq | DFU and foot-skin wound context | Healed/healing-associated vs non-healing DFU context | 14 samples: 9 healer and 5 non-healer in the current stromal analysis | Independent scRNA validation of stromal substates and consensus signature scoring | Also used in a prior Biology Direct DFU endothelial study; the present study focuses on stromal/fibroblast repair-state validation |
+| GSE134431 | Bulk transcriptomics | DFU wound tissue | Healing outcome | 13 samples: 7 healer and 6 non-healer | External cross-platform validation of the scRNA-derived stromal signature | Bulk tissue cannot prove stromal cell origin or prospective clinical prediction |
+| GSE166120 | GeoMx/spatial-like wound resource | DFU/wound tissue context | Region-level or contextual wound signal | Not used for primary sample-level healing claims | Boundary/context resource for tissue interpretation | Contextual only; not treated as independent healing-outcome validation |
+| GSE199939 | Bulk transcriptomics | DFU disease context | DFU-related tissue perturbation | Not used for primary sample-level healing claims | Disease-context resource | Contextual only; not used to define the stromal repair-state claim |
+| FinnGen/protein-QTL resources | Genetic/proteogenomic public resources | Lower-limb ulcer proxy and target-related evidence | Target-related boundary analysis | Not applicable | Negative or boundary evidence for HGF/MET target prioritization | Proxy phenotypes and genetic target evidence are insufficient for causal or therapeutic claims |
+
 Table 2. Key sample-level statistics and robustness results.
+
+| Result family | Readout | Cohorts or contexts | Main result | Interpretation |
+|---|---|---|---|---|
+| Stromal score meta-analysis | Active repair minus homeostatic/quiescent score | GSE231643 + GSE165816 | Pooled Hedges g = 2.071; 95% CI 1.008 to 3.133; meta p = 1.33e-4; FDR = 7.34e-4 | Stronger active repair-remodeling balance in healing samples |
+| Stromal score meta-analysis | Active repair-remodeling score | GSE231643 + GSE165816 | Pooled Hedges g = 1.739; 95% CI 0.754 to 2.724; meta p = 5.38e-4; FDR = 1.62e-3 | Healing samples show higher active repair-remodeling score |
+| Stromal score meta-analysis | Homeostatic/quiescent-like score | GSE231643 + GSE165816 | Pooled Hedges g = -1.906; 95% CI -3.196 to -0.616; meta p = 0.00378; FDR = 0.00567 | Non-healing samples show relatively higher homeostatic/quiescent-like stromal signal |
+| Stromal fraction meta-analysis | Homeostatic/quiescent-like stromal fraction | GSE231643 + GSE165816 | Pooled Hedges g = -1.653; 95% CI -2.614 to -0.692; meta p = 7.47e-4; FDR = 0.00187 | Healing samples show lower quiescent-like stromal fraction |
+| Stromal fraction meta-analysis | Active repair-remodeling stromal fraction | GSE231643 + GSE165816 | Pooled Hedges g = 1.379; 95% CI 0.457 to 2.301; meta p = 0.00338; FDR = 0.00564 | Healing samples show higher active repair-remodeling stromal fraction |
+| Signature bridge | Consensus stromal signature balance | GSE231643 + GSE165816 + GSE134431 | Pooled Hedges g = 1.745; 95% CI 0.960 to 2.529; meta p = 1.30e-5; FDR = 1.94e-4 | Stromal state signal is detectable across scRNA and external bulk contexts |
+| Top-gene removal | z-mean balance after removing top 15 genes per direction | Four scoring contexts | Direction preserved in all contexts; p values 0.01786 to 0.04487 | Signature is not driven only by top-ranked genes |
+| Rank sensitivity | Rank-balance scoring | Three scoring contexts | Positive in all contexts; GSE134431 outcome-only p = 0.05128 | Direction robust to non-parametric scoring; bulk rank result borderline |
+| Random controls | Expression/variance-matched random gene sets | Four scoring contexts | Observed differences exceeded random 99th percentile in all contexts; empirical p = 0.000999 | Signature is unlikely to reflect arbitrary matched gene-set behavior |
+| Boundary analysis | HGF/MET and focused ligand-receptor axes | scRNA cohorts | No stable replicated primary mechanism | HGF/MET should not be the title, abstract, or primary mechanism |
