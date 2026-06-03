@@ -186,7 +186,7 @@ Not applicable.
 
 ### Availability of data and materials
 
-All datasets analyzed in this study are publicly available from the Gene Expression Omnibus or other public repositories under the accessions listed in Table 1. Analysis scripts and processed result files have been assembled for public release at the planned repository https://github.com/z137534509-spec/dfu-stromal-repair-state. The final public URL and archived DOI should be verified immediately before submission.
+All datasets analyzed in this study are publicly available from the Gene Expression Omnibus or other public repositories under the accessions listed in Table 1. Analysis scripts, processed result files, and first-pass figure drafts are available at https://github.com/z137534509-spec/dfu-stromal-repair-state. An archived DOI may be added before submission if a Zenodo or equivalent release is created.
 
 ### Competing interests
 
