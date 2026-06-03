@@ -1,0 +1,13 @@
+panel_type,panel,genes,n_genes
+lineage_qc,fibroblast_core,COL1A1;COL1A2;COL3A1;DCN;LUM;PDGFRA;FAP;COL6A3,8
+lineage_qc,keratinocyte_negative,KRT14;KRT5;KRT1;KRT10;KRT15;KRT17,6
+lineage_qc,endothelial_negative,PECAM1;VWF;CDH5;CLDN5;ESAM,5
+lineage_qc,macrophage_negative,LST1;C1QA;C1QB;C1QC;CD68;CD14;MS4A7,7
+lineage_qc,neutrophil_negative,S100A8;S100A9;FCGR3B;CSF3R,4
+lineage_qc,lymphocyte_negative,CD3D;CD3E;TRAC;NKG7;MS4A1;CD79A,6
+stromal_state,active_repair_remodeling,MMP13;CHI3L1;CHI3L2;CXCL5;CXCL6;CCL20;COL10A1;HAS1;SAA1;SAA2;LBP;LIF;ALPL;CXCL1;CXCL3;C15orf48,16
+stromal_state,homeostatic_quiescent_like,CXCL14;APOD;SELENOP;ITIH5;F10;BMP4;APCDD1;ADIRF;TNXB;SPRY1;CRABP1;ABCA8;PAMR1;HPSE2,14
+stromal_state,ecm_structural,COL1A1;COL1A2;COL3A1;COL6A3;DCN;LUM;FN1;POSTN;MMP2;TIMP1;THBS1,11
+stromal_state,contractile_perivascular_like,ACTA2;TAGLN;MYL9;TPM2;CNN1;MYH11;RGS5;PDGFRB;MCAM;CSPG4;NOTCH3,11
+stromal_state,inflammatory_cytokine,IL6;CXCL8;CCL2;CXCL1;CXCL2;CXCL3;TNFAIP3;NFKBIA;ICAM1;CCL7,10
+stromal_state,proliferative,MKI67;TOP2A;CENPF;UBE2C;STMN1;PCLAF;TYMS;MCM5;PCNA,9

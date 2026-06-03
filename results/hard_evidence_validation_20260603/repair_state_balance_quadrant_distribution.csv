@@ -1,0 +1,16 @@
+dataset,analysis_layer,group_label,balance_quadrant,n_samples,pct_samples
+GSE134431_bulk,bulk_outcome,Healer,High repair / high stress,5,0.7142857142857143
+GSE134431_bulk,bulk_outcome,Healer,Low repair / low stress,2,0.2857142857142857
+GSE134431_bulk,bulk_outcome,Non-Healer,High repair / high stress,1,0.16666666666666666
+GSE134431_bulk,bulk_outcome,Non-Healer,Low repair / low stress,5,0.8333333333333334
+GSE165816_scRNA,fibroblast_stromal_scRNA,Healer,High repair / high stress,4,0.4444444444444444
+GSE165816_scRNA,fibroblast_stromal_scRNA,Healer,High repair / low stress,1,0.1111111111111111
+GSE165816_scRNA,fibroblast_stromal_scRNA,Healer,Low repair / high stress,2,0.2222222222222222
+GSE165816_scRNA,fibroblast_stromal_scRNA,Healer,Low repair / low stress,2,0.2222222222222222
+GSE165816_scRNA,fibroblast_stromal_scRNA,Non-Healer,Low repair / high stress,1,0.2
+GSE165816_scRNA,fibroblast_stromal_scRNA,Non-Healer,Low repair / low stress,4,0.8
+GSE231643_scRNA,fibroblast_stromal_scRNA,Healer,High repair / high stress,3,0.6
+GSE231643_scRNA,fibroblast_stromal_scRNA,Healer,High repair / low stress,1,0.2
+GSE231643_scRNA,fibroblast_stromal_scRNA,Healer,Low repair / low stress,1,0.2
+GSE231643_scRNA,fibroblast_stromal_scRNA,Non-Healer,Low repair / high stress,1,0.3333333333333333
+GSE231643_scRNA,fibroblast_stromal_scRNA,Non-Healer,Low repair / low stress,2,0.6666666666666666

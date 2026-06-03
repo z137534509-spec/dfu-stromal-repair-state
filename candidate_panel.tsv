@@ -1,0 +1,25 @@
+gene	axis	rationale
+HGF	HGF_MET	therapy-axis ligand; central to project premise
+MET	HGF_MET	HGF receptor; pathway anchor
+KDR	angiogenesis	VEGFR2; angiogenesis and vascular repair
+FLT1	angiogenesis	VEGFR1; vascular/immune angiogenesis biology
+VEGFA	angiogenesis	canonical pro-angiogenic factor
+ANGPT1	angiogenesis	vessel stabilization and endothelial repair
+ANGPT2	angiogenesis	vessel remodeling/inflammation switch
+TEK	angiogenesis	TIE2 receptor for angiopoietins
+PDGFB	stromal_vascular	pericyte/stromal vascular remodeling
+PDGFRB	stromal_vascular	pericyte/fibroblast receptor
+FGF2	repair_growth	growth factor with wound-repair relevance
+FGFR1	repair_growth	FGF receptor; druggable signaling node
+MMP13	healing_fibroblast	healing-associated fibroblast/ECM remodeling marker in DFU scRNA literature
+TIMP1	healing_fibroblast	ECM remodeling/healing-associated marker
+CHI3L1	healing_fibroblast	inflammatory fibroblast marker reported in DFU healing context
+NRG1	healing_fibroblast	healing-associated fibroblast signaling marker
+COL7A1	barrier_repair	wound epithelial/basement-membrane repair marker
+CXCL12	cell_communication	fibroblast/endothelial/immune recruitment axis
+CXCL8	inflammation	neutrophil/macrophage inflammatory mediator
+SPP1	inflammation	SPP1 macrophage/fibroblast wound-disruptive axis candidate
+IL6	inflammation	inflammatory cytokine; druggable pathway context
+TNF	inflammation	inflammatory cytokine; strong druggability but high pleiotropy
+TGFB1	fibrosis_repair	fibrosis/repair switch
+MMP9	ecm_inflammation	ECM degradation/inflammatory wound mediator

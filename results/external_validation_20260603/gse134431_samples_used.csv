@@ -1,0 +1,22 @@
+sample_id,external_id,patient_id,group,healing_status
+s07,Sample02_DFS20,Diabetic foot skin- Donor #20,DFS,DFS
+s08,Sample03_DFS21,Diabetic foot skin- Donor #21,DFS,DFS
+s09,Sample04_DFS31,Diabetic foot skin- Donor #31,DFS,DFS
+s10,Sample05_DFS32,Diabetic foot skin- Donor #32,DFS,DFS
+s11,Sample06_DFS34,Diabetic foot skin- Donor #34,DFS,DFS
+s12,Sample07_DFS37,Diabetic foot skin- Donor #37,DFS,DFS
+s13,Sample08_DFS39,Diabetic foot skin- Donor #39,DFS,DFS
+s14,Sample09_UM#7W4,DFU- Patient UM#7Week4,DFU,Healer
+s15,Sample10_UM#8W4,DFU- Patient UM#8Week4,DFU,Healer
+s16,Sample11_UM#15W0,DFU- Patient UM#15Week0,DFU,Healer
+s17,Sample12_UM#23W0,DFU- Patient UM#23Week0,DFU,Healer
+s18,Sample13_UM#24W0,DFU- Patient UM#24Week0,DFU,Healer
+s19,Sample14_UM#30W4,DFU- Patient UM#30Week4,DFU,Healer
+s20,Sample15_P2#13,DFU- Patient P2#13,DFU,Healer
+s21,Sample16_UM#27W4,DFU- Patient UM#27Week4,DFU,Non-Healer
+s22,Sample17_UM#28W4,DFU- Patient UM#28Week4,DFU,Non-Healer
+s23,Sample18_UM#31W4,DFU- Patient UM#31Week4,DFU,Non-Healer
+s24,Sample19_P2#01,DFU- Patient P2#1,DFU,Non-Healer
+s25,Sample20_P2#03,DFU- Patient P2#3,DFU,Non-Healer
+s27,Sample22_P2#21,DFU- Patient P2#21,DFU,Non-Healer
+s29,Sample01_DFS11,Diabetic foot skin- Donor #11,DFS,DFS

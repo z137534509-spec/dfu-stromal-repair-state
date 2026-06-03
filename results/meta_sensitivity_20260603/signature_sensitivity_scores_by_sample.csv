@@ -1,0 +1,429 @@
+dataset,sample_id,healing_status,context,context_description,method,removal_mode,removed_each_direction,n_up_genes_available,n_down_genes_available,score,external_id,patient_id,group
+GSE231643_scRNA,GSM7295144_H1,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,0.9731324568017329,,,
+GSE231643_scRNA,GSM7295145_H2,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,0.621371662205243,,,
+GSE231643_scRNA,GSM7295146_H3,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,1.4736680392149144,,,
+GSE231643_scRNA,GSM7295147_H4,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,1.4136366133606928,,,
+GSE231643_scRNA,GSM7295148_NH1,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,-2.8467301863629295,,,
+GSE231643_scRNA,GSM7295149_NH2,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,0.022600369865141103,,,
+GSE231643_scRNA,GSM8278602_H5,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,1.0866421064295713,,,
+GSE231643_scRNA,GSM8278603_NH4,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,-2.7443210615143654,,,
+GSE231643_scRNA,GSM7295144_H1,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,0.9444549499063197,,,
+GSE231643_scRNA,GSM7295145_H2,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,0.6691081204605194,,,
+GSE231643_scRNA,GSM7295146_H3,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,1.4916840066702959,,,
+GSE231643_scRNA,GSM7295147_H4,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,1.353932553032768,,,
+GSE231643_scRNA,GSM7295148_NH1,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,-2.7493846852805897,,,
+GSE231643_scRNA,GSM7295149_NH2,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,-0.005254948679242165,,,
+GSE231643_scRNA,GSM8278602_H5,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,1.020890222134153,,,
+GSE231643_scRNA,GSM8278603_NH4,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,-2.7254302182442234,,,
+GSE231643_scRNA,GSM7295144_H1,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,1.0085965250260185,,,
+GSE231643_scRNA,GSM7295145_H2,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,0.6058514280004216,,,
+GSE231643_scRNA,GSM7295146_H3,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,1.5360939493798185,,,
+GSE231643_scRNA,GSM7295147_H4,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,1.2913614802045679,,,
+GSE231643_scRNA,GSM7295148_NH1,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,-2.6303207378647215,,,
+GSE231643_scRNA,GSM7295149_NH2,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,-0.15191426875503905,,,
+GSE231643_scRNA,GSM8278602_H5,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,0.9745326554110257,,,
+GSE231643_scRNA,GSM8278603_NH4,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,-2.6342010314020916,,,
+GSE231643_scRNA,GSM7295144_H1,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,0.8954091367305245,,,
+GSE231643_scRNA,GSM7295145_H2,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,0.6268040273101958,,,
+GSE231643_scRNA,GSM7295146_H3,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,1.6201711925349496,,,
+GSE231643_scRNA,GSM7295147_H4,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,1.2922059705848357,,,
+GSE231643_scRNA,GSM7295148_NH1,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,-2.5767125436092986,,,
+GSE231643_scRNA,GSM7295149_NH2,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,-0.11434006009091058,,,
+GSE231643_scRNA,GSM8278602_H5,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,0.8421687288281998,,,
+GSE231643_scRNA,GSM8278603_NH4,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,-2.5857064522884956,,,
+GSE231643_scRNA,GSM7295144_H1,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,0.3364932749959487,,,
+GSE231643_scRNA,GSM7295145_H2,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,0.30060362988170464,,,
+GSE231643_scRNA,GSM7295146_H3,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,0.39893807729703445,,,
+GSE231643_scRNA,GSM7295147_H4,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,0.38647200615783506,,,
+GSE231643_scRNA,GSM7295148_NH1,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,-0.20354379355047814,,,
+GSE231643_scRNA,GSM7295149_NH2,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,0.24990074542213603,,,
+GSE231643_scRNA,GSM8278602_H5,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,0.38357488656619676,,,
+GSE231643_scRNA,GSM8278603_NH4,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,-0.14628301733916704,,,
+GSE231643_scRNA,GSM7295144_H1,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,0.28877977637335916,,,
+GSE231643_scRNA,GSM7295145_H2,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,0.2675176227515801,,,
+GSE231643_scRNA,GSM7295146_H3,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,0.3673973018959652,,,
+GSE231643_scRNA,GSM7295147_H4,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,0.34106526494895484,,,
+GSE231643_scRNA,GSM7295148_NH1,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,-0.18707219251336893,,,
+GSE231643_scRNA,GSM7295149_NH2,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,0.21443789499270793,,,
+GSE231643_scRNA,GSM8278602_H5,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,0.34173553719008254,,,
+GSE231643_scRNA,GSM8278603_NH4,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,-0.14763247447739436,,,
+GSE231643_scRNA,GSM7295144_H1,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,0.2732992525522605,,,
+GSE231643_scRNA,GSM7295145_H2,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,0.24854384419056874,,,
+GSE231643_scRNA,GSM7295146_H3,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,0.35217094069032573,,,
+GSE231643_scRNA,GSM7295147_H4,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,0.3114540289256197,,,
+GSE231643_scRNA,GSM7295148_NH1,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,-0.17897423432182802,,,
+GSE231643_scRNA,GSM7295149_NH2,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,0.17770797885269818,,,
+GSE231643_scRNA,GSM8278602_H5,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,0.315370533543996,,,
+GSE231643_scRNA,GSM8278603_NH4,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,-0.13762305542051512,,,
+GSE231643_scRNA,GSM7295144_H1,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,0.24991391184572997,,,
+GSE231643_scRNA,GSM7295145_H2,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,0.24852232215200143,,,
+GSE231643_scRNA,GSM7295146_H3,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,0.33951243720628743,,,
+GSE231643_scRNA,GSM7295147_H4,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,0.29480635229298335,,,
+GSE231643_scRNA,GSM7295148_NH1,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,-0.14626681251012796,,,
+GSE231643_scRNA,GSM7295149_NH2,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,0.1657176713660672,,,
+GSE231643_scRNA,GSM8278602_H5,Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,0.27727779128180197,,,
+GSE231643_scRNA,GSM8278603_NH4,Non-Healer,GSE231643_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,-0.13185666828714937,,,
+GSE165816_scRNA,GSM5050523_G2,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,0.11671473949149835,,,
+GSE165816_scRNA,GSM5050527_G4,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,1.1727082891829896,,,
+GSE165816_scRNA,GSM5050530_G6,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,0.2906745981479482,,,
+GSE165816_scRNA,GSM5050531_G7,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,1.638093597712467,,,
+GSE165816_scRNA,GSM5050532_G8,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,0.3394897300904531,,,
+GSE165816_scRNA,GSM5050533_G9,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,-2.587302234379489,,,
+GSE165816_scRNA,GSM5050539_G15,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,2.0377616844930277,,,
+GSE165816_scRNA,GSM5050547_G23,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,1.5515038787603515,,,
+GSE165816_scRNA,GSM5050557_G33,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,-2.505123237059367,,,
+GSE165816_scRNA,GSM5050558_G34,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,-2.1994422895948613,,,
+GSE165816_scRNA,GSM5050563_G39,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,-0.46729386514047266,,,
+GSE165816_scRNA,GSM5050566_G42,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,-1.0168394346156038,,,
+GSE165816_scRNA,GSM5050569_G45,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,0.896082742058733,,,
+GSE165816_scRNA,GSM5050573_G49,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,full,0,30,30,0.7329718008523248,,,
+GSE165816_scRNA,GSM5050523_G2,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,0.18123957856039377,,,
+GSE165816_scRNA,GSM5050527_G4,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,1.0784452928426542,,,
+GSE165816_scRNA,GSM5050530_G6,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,0.2699439909868013,,,
+GSE165816_scRNA,GSM5050531_G7,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,1.5773932185494475,,,
+GSE165816_scRNA,GSM5050532_G8,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,0.3438165514677423,,,
+GSE165816_scRNA,GSM5050533_G9,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,-2.6057614714301973,,,
+GSE165816_scRNA,GSM5050539_G15,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,2.0635159536420424,,,
+GSE165816_scRNA,GSM5050547_G23,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,1.4801466450409941,,,
+GSE165816_scRNA,GSM5050557_G33,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,-2.420580640008546,,,
+GSE165816_scRNA,GSM5050558_G34,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,-2.101354213299421,,,
+GSE165816_scRNA,GSM5050563_G39,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,-0.4729620032348112,,,
+GSE165816_scRNA,GSM5050566_G42,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,-1.0826823664045486,,,
+GSE165816_scRNA,GSM5050569_G45,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,0.9848379510222265,,,
+GSE165816_scRNA,GSM5050573_G49,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top5_each_direction,5,25,25,0.7040015122652213,,,
+GSE165816_scRNA,GSM5050523_G2,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,0.09655166092705628,,,
+GSE165816_scRNA,GSM5050527_G4,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,0.9557905951615813,,,
+GSE165816_scRNA,GSM5050530_G6,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,0.3035965866122604,,,
+GSE165816_scRNA,GSM5050531_G7,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,1.5098988707452001,,,
+GSE165816_scRNA,GSM5050532_G8,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,0.4338430581570036,,,
+GSE165816_scRNA,GSM5050533_G9,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,-2.652999750728241,,,
+GSE165816_scRNA,GSM5050539_G15,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,2.034440039870814,,,
+GSE165816_scRNA,GSM5050547_G23,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,1.3940764587143746,,,
+GSE165816_scRNA,GSM5050557_G33,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,-2.376586154551024,,,
+GSE165816_scRNA,GSM5050558_G34,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,-1.9906156748319987,,,
+GSE165816_scRNA,GSM5050563_G39,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,-0.4737524384028983,,,
+GSE165816_scRNA,GSM5050566_G42,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,-0.9937437563492342,,,
+GSE165816_scRNA,GSM5050569_G45,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,1.0878117889789674,,,
+GSE165816_scRNA,GSM5050573_G49,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top10_each_direction,10,20,20,0.67168871569614,,,
+GSE165816_scRNA,GSM5050523_G2,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,0.0015679651643614179,,,
+GSE165816_scRNA,GSM5050527_G4,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,1.1112591059053811,,,
+GSE165816_scRNA,GSM5050530_G6,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,0.30030492483936283,,,
+GSE165816_scRNA,GSM5050531_G7,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,1.4764936746792685,,,
+GSE165816_scRNA,GSM5050532_G8,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,0.38907661055162635,,,
+GSE165816_scRNA,GSM5050533_G9,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,-2.5261504443824494,,,
+GSE165816_scRNA,GSM5050539_G15,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,1.9530243466476194,,,
+GSE165816_scRNA,GSM5050547_G23,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,1.5121732074867453,,,
+GSE165816_scRNA,GSM5050557_G33,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,-2.4216925521909416,,,
+GSE165816_scRNA,GSM5050558_G34,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,-2.1119853429730027,,,
+GSE165816_scRNA,GSM5050563_G39,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,-0.5409050079917435,,,
+GSE165816_scRNA,GSM5050566_G42,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,-0.8210357823099435,,,
+GSE165816_scRNA,GSM5050569_G45,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,0.9916989235300913,,,
+GSE165816_scRNA,GSM5050573_G49,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,z_mean_balance,remove_top15_each_direction,15,15,15,0.6861703710436248,,,
+GSE165816_scRNA,GSM5050523_G2,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,-0.016550700858855794,,,
+GSE165816_scRNA,GSM5050527_G4,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,0.10222360638470274,,,
+GSE165816_scRNA,GSM5050530_G6,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,0.0032034921406576267,,,
+GSE165816_scRNA,GSM5050531_G7,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,0.15610213093501846,,,
+GSE165816_scRNA,GSM5050532_G8,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,0.02353396937287322,,,
+GSE165816_scRNA,GSM5050533_G9,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,-0.3968218279047155,,,
+GSE165816_scRNA,GSM5050539_G15,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,0.20228386809269172,,,
+GSE165816_scRNA,GSM5050547_G23,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,0.14662686355533927,,,
+GSE165816_scRNA,GSM5050557_G33,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,-0.29550062793712495,,,
+GSE165816_scRNA,GSM5050558_G34,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,-0.2556813117809107,,,
+GSE165816_scRNA,GSM5050563_G39,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,-0.09204950575271431,,,
+GSE165816_scRNA,GSM5050566_G42,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,-0.15883416383082172,,,
+GSE165816_scRNA,GSM5050569_G45,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,0.03412787635715442,,,
+GSE165816_scRNA,GSM5050573_G49,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,full,0,30,30,0.061888267703775646,,,
+GSE165816_scRNA,GSM5050523_G2,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,-0.012216212931453474,,,
+GSE165816_scRNA,GSM5050527_G4,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,0.08912797763733593,,,
+GSE165816_scRNA,GSM5050530_G6,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,-0.003337384540593291,,,
+GSE165816_scRNA,GSM5050531_G7,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,0.14854764219737482,,,
+GSE165816_scRNA,GSM5050532_G8,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,0.01791200777831803,,,
+GSE165816_scRNA,GSM5050533_G9,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,-0.3878688624210015,,,
+GSE165816_scRNA,GSM5050539_G15,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,0.18792719980554196,,,
+GSE165816_scRNA,GSM5050547_G23,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,0.1348359261059795,,,
+GSE165816_scRNA,GSM5050557_G33,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,-0.26557365094798235,,,
+GSE165816_scRNA,GSM5050558_G34,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,-0.23511910549343695,,,
+GSE165816_scRNA,GSM5050563_G39,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,-0.09049222168206128,,,
+GSE165816_scRNA,GSM5050566_G42,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,-0.15632778317938745,,,
+GSE165816_scRNA,GSM5050569_G45,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,0.031725814292659416,,,
+GSE165816_scRNA,GSM5050573_G49,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top5_each_direction,5,25,25,0.05454788526981036,,,
+GSE165816_scRNA,GSM5050523_G2,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,-0.02065659941662612,,,
+GSE165816_scRNA,GSM5050527_G4,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,0.07645311740398641,,,
+GSE165816_scRNA,GSM5050530_G6,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,0.004565963782207083,,,
+GSE165816_scRNA,GSM5050531_G7,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,0.13768458313077314,,,
+GSE165816_scRNA,GSM5050532_G8,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,0.02672429508993679,,,
+GSE165816_scRNA,GSM5050533_G9,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,-0.3800285610111812,,,
+GSE165816_scRNA,GSM5050539_G15,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,0.18227394263490515,,,
+GSE165816_scRNA,GSM5050547_G23,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,0.12270676349052012,,,
+GSE165816_scRNA,GSM5050557_G33,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,-0.2472472046669908,,,
+GSE165816_scRNA,GSM5050558_G34,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,-0.2024026191054935,,,
+GSE165816_scRNA,GSM5050563_G39,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,-0.08599750850753529,,,
+GSE165816_scRNA,GSM5050566_G42,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,-0.13847153014098212,,,
+GSE165816_scRNA,GSM5050569_G45,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,0.05221195916383081,,,
+GSE165816_scRNA,GSM5050573_G49,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top10_each_direction,10,20,20,0.048977576567817094,,,
+GSE165816_scRNA,GSM5050523_G2,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,-0.02553475935828886,,,
+GSE165816_scRNA,GSM5050527_G4,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,0.09801895964997553,,,
+GSE165816_scRNA,GSM5050530_G6,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,0.015209244854966886,,,
+GSE165816_scRNA,GSM5050531_G7,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,0.1440761221844109,,,
+GSE165816_scRNA,GSM5050532_G8,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,0.03321989953005977,,,
+GSE165816_scRNA,GSM5050533_G9,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,-0.34362339977313244,,,
+GSE165816_scRNA,GSM5050539_G15,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,0.1839511424404473,,,
+GSE165816_scRNA,GSM5050547_G23,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,0.1520883973424083,,,
+GSE165816_scRNA,GSM5050557_G33,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,-0.24014746394425557,,,
+GSE165816_scRNA,GSM5050558_G34,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,-0.20050437530384058,,,
+GSE165816_scRNA,GSM5050563_G39,Non-Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,-0.07571503808134827,,,
+GSE165816_scRNA,GSM5050566_G42,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,-0.07578593420839397,,,
+GSE165816_scRNA,GSM5050569_G45,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,0.0517045454545455,,,
+GSE165816_scRNA,GSM5050573_G49,Healer,GSE165816_scRNA,scRNA fibroblast/stromal pseudobulk,rank_balance,remove_top15_each_direction,15,15,15,0.05757677037757236,,,
+GSE134431_bulk,s07,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,-0.9651679003499205,Sample02_DFS20,Diabetic foot skin- Donor #20,DFS
+GSE134431_bulk,s08,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,-1.0414517351352077,Sample03_DFS21,Diabetic foot skin- Donor #21,DFS
+GSE134431_bulk,s09,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,1.0020371866196678,Sample04_DFS31,Diabetic foot skin- Donor #31,DFS
+GSE134431_bulk,s10,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,-0.7646100896308663,Sample05_DFS32,Diabetic foot skin- Donor #32,DFS
+GSE134431_bulk,s11,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,-0.16724968361068915,Sample06_DFS34,Diabetic foot skin- Donor #34,DFS
+GSE134431_bulk,s12,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,-1.5057765844256843,Sample07_DFS37,Diabetic foot skin- Donor #37,DFS
+GSE134431_bulk,s13,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,-0.5516991884350391,Sample08_DFS39,Diabetic foot skin- Donor #39,DFS
+GSE134431_bulk,s14,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,-0.15001411535384956,Sample09_UM#7W4,DFU- Patient UM#7Week4,DFU
+GSE134431_bulk,s15,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,1.4056823706974164,Sample10_UM#8W4,DFU- Patient UM#8Week4,DFU
+GSE134431_bulk,s16,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,1.9968502521772682,Sample11_UM#15W0,DFU- Patient UM#15Week0,DFU
+GSE134431_bulk,s17,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,-0.14731993481193656,Sample12_UM#23W0,DFU- Patient UM#23Week0,DFU
+GSE134431_bulk,s18,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,1.2289217608418015,Sample13_UM#24W0,DFU- Patient UM#24Week0,DFU
+GSE134431_bulk,s19,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,0.30820631659454717,Sample14_UM#30W4,DFU- Patient UM#30Week4,DFU
+GSE134431_bulk,s20,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,0.8985764493177684,Sample15_P2#13,DFU- Patient P2#13,DFU
+GSE134431_bulk,s21,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,-0.5036970310666724,Sample16_UM#27W4,DFU- Patient UM#27Week4,DFU
+GSE134431_bulk,s22,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,-0.5361454291634185,Sample17_UM#28W4,DFU- Patient UM#28Week4,DFU
+GSE134431_bulk,s23,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,0.44426253792890125,Sample18_UM#31W4,DFU- Patient UM#31Week4,DFU
+GSE134431_bulk,s24,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,-0.34155533932011245,Sample19_P2#01,DFU- Patient P2#1,DFU
+GSE134431_bulk,s25,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,-0.004151636729744945,Sample20_P2#03,DFU- Patient P2#3,DFU
+GSE134431_bulk,s27,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,0.42443994722596334,Sample22_P2#21,DFU- Patient P2#21,DFU
+GSE134431_bulk,s29,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,full,0,30,30,-1.0301381533701917,Sample01_DFS11,Diabetic foot skin- Donor #11,DFS
+GSE134431_bulk,s07,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,-0.9421854735312958,Sample02_DFS20,Diabetic foot skin- Donor #20,DFS
+GSE134431_bulk,s08,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,-0.9938831609265794,Sample03_DFS21,Diabetic foot skin- Donor #21,DFS
+GSE134431_bulk,s09,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,0.988397824406303,Sample04_DFS31,Diabetic foot skin- Donor #31,DFS
+GSE134431_bulk,s10,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,-0.6927369737413531,Sample05_DFS32,Diabetic foot skin- Donor #32,DFS
+GSE134431_bulk,s11,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,-0.21993442596117518,Sample06_DFS34,Diabetic foot skin- Donor #34,DFS
+GSE134431_bulk,s12,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,-1.4285439910084974,Sample07_DFS37,Diabetic foot skin- Donor #37,DFS
+GSE134431_bulk,s13,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,-0.58202909947671,Sample08_DFS39,Diabetic foot skin- Donor #39,DFS
+GSE134431_bulk,s14,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,-0.17110969968022938,Sample09_UM#7W4,DFU- Patient UM#7Week4,DFU
+GSE134431_bulk,s15,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,1.380651863839793,Sample10_UM#8W4,DFU- Patient UM#8Week4,DFU
+GSE134431_bulk,s16,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,1.97543040041227,Sample11_UM#15W0,DFU- Patient UM#15Week0,DFU
+GSE134431_bulk,s17,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,-0.11174079967102596,Sample12_UM#23W0,DFU- Patient UM#23Week0,DFU
+GSE134431_bulk,s18,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,1.204333619308,Sample13_UM#24W0,DFU- Patient UM#24Week0,DFU
+GSE134431_bulk,s19,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,0.3325481708474268,Sample14_UM#30W4,DFU- Patient UM#30Week4,DFU
+GSE134431_bulk,s20,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,0.8091541760974482,Sample15_P2#13,DFU- Patient P2#13,DFU
+GSE134431_bulk,s21,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,-0.47009534080156123,Sample16_UM#27W4,DFU- Patient UM#27Week4,DFU
+GSE134431_bulk,s22,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,-0.5008115646721334,Sample17_UM#28W4,DFU- Patient UM#28Week4,DFU
+GSE134431_bulk,s23,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,0.4377234946801304,Sample18_UM#31W4,DFU- Patient UM#31Week4,DFU
+GSE134431_bulk,s24,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,-0.31419301358975543,Sample19_P2#01,DFU- Patient P2#1,DFU
+GSE134431_bulk,s25,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,-0.03116552374883963,Sample20_P2#03,DFU- Patient P2#3,DFU
+GSE134431_bulk,s27,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,0.3921109547783982,Sample22_P2#21,DFU- Patient P2#21,DFU
+GSE134431_bulk,s29,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top5_each_direction,5,25,25,-1.061921437560616,Sample01_DFS11,Diabetic foot skin- Donor #11,DFS
+GSE134431_bulk,s07,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,-0.973035213010446,Sample02_DFS20,Diabetic foot skin- Donor #20,DFS
+GSE134431_bulk,s08,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,-1.0644614343924523,Sample03_DFS21,Diabetic foot skin- Donor #21,DFS
+GSE134431_bulk,s09,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,0.9288677125892226,Sample04_DFS31,Diabetic foot skin- Donor #31,DFS
+GSE134431_bulk,s10,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,-0.6649123962489558,Sample05_DFS32,Diabetic foot skin- Donor #32,DFS
+GSE134431_bulk,s11,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,-0.0436622739055037,Sample06_DFS34,Diabetic foot skin- Donor #34,DFS
+GSE134431_bulk,s12,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,-1.4271988522870904,Sample07_DFS37,Diabetic foot skin- Donor #37,DFS
+GSE134431_bulk,s13,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,-0.729002531366554,Sample08_DFS39,Diabetic foot skin- Donor #39,DFS
+GSE134431_bulk,s14,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,-0.14301213509894894,Sample09_UM#7W4,DFU- Patient UM#7Week4,DFU
+GSE134431_bulk,s15,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,1.2046475570667114,Sample10_UM#8W4,DFU- Patient UM#8Week4,DFU
+GSE134431_bulk,s16,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,1.8607385697759584,Sample11_UM#15W0,DFU- Patient UM#15Week0,DFU
+GSE134431_bulk,s17,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,-0.17013969756172864,Sample12_UM#23W0,DFU- Patient UM#23Week0,DFU
+GSE134431_bulk,s18,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,1.2775003004625418,Sample13_UM#24W0,DFU- Patient UM#24Week0,DFU
+GSE134431_bulk,s19,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,0.3610376438641605,Sample14_UM#30W4,DFU- Patient UM#30Week4,DFU
+GSE134431_bulk,s20,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,0.9695108735704311,Sample15_P2#13,DFU- Patient P2#13,DFU
+GSE134431_bulk,s21,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,-0.40647587957604936,Sample16_UM#27W4,DFU- Patient UM#27Week4,DFU
+GSE134431_bulk,s22,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,-0.4293924601120292,Sample17_UM#28W4,DFU- Patient UM#28Week4,DFU
+GSE134431_bulk,s23,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,0.27329909613364034,Sample18_UM#31W4,DFU- Patient UM#31Week4,DFU
+GSE134431_bulk,s24,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,-0.2326303938419575,Sample19_P2#01,DFU- Patient P2#1,DFU
+GSE134431_bulk,s25,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,0.015827189270679054,Sample20_P2#03,DFU- Patient P2#3,DFU
+GSE134431_bulk,s27,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,0.4391133859659183,Sample22_P2#21,DFU- Patient P2#21,DFU
+GSE134431_bulk,s29,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top10_each_direction,10,20,20,-1.0466190612975501,Sample01_DFS11,Diabetic foot skin- Donor #11,DFS
+GSE134431_bulk,s07,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,-1.0107387613104601,Sample02_DFS20,Diabetic foot skin- Donor #20,DFS
+GSE134431_bulk,s08,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,-1.0130388986925314,Sample03_DFS21,Diabetic foot skin- Donor #21,DFS
+GSE134431_bulk,s09,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,0.8674732509996941,Sample04_DFS31,Diabetic foot skin- Donor #31,DFS
+GSE134431_bulk,s10,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,-0.8061797173491438,Sample05_DFS32,Diabetic foot skin- Donor #32,DFS
+GSE134431_bulk,s11,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,-0.2647710254027914,Sample06_DFS34,Diabetic foot skin- Donor #34,DFS
+GSE134431_bulk,s12,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,-1.4170422276813797,Sample07_DFS37,Diabetic foot skin- Donor #37,DFS
+GSE134431_bulk,s13,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,-0.700299223631083,Sample08_DFS39,Diabetic foot skin- Donor #39,DFS
+GSE134431_bulk,s14,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,-0.06393322055891526,Sample09_UM#7W4,DFU- Patient UM#7Week4,DFU
+GSE134431_bulk,s15,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,1.2240400723197113,Sample10_UM#8W4,DFU- Patient UM#8Week4,DFU
+GSE134431_bulk,s16,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,1.8487950622290263,Sample11_UM#15W0,DFU- Patient UM#15Week0,DFU
+GSE134431_bulk,s17,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,-0.020603054340905036,Sample12_UM#23W0,DFU- Patient UM#23Week0,DFU
+GSE134431_bulk,s18,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,1.2435519478951667,Sample13_UM#24W0,DFU- Patient UM#24Week0,DFU
+GSE134431_bulk,s19,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,0.3502581872696074,Sample14_UM#30W4,DFU- Patient UM#30Week4,DFU
+GSE134431_bulk,s20,Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,0.8414449715718805,Sample15_P2#13,DFU- Patient P2#13,DFU
+GSE134431_bulk,s21,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,-0.2752649108231339,Sample16_UM#27W4,DFU- Patient UM#27Week4,DFU
+GSE134431_bulk,s22,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,-0.24217926357396552,Sample17_UM#28W4,DFU- Patient UM#28Week4,DFU
+GSE134431_bulk,s23,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,0.3637027750518289,Sample18_UM#31W4,DFU- Patient UM#31Week4,DFU
+GSE134431_bulk,s24,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,-0.15212230574084884,Sample19_P2#01,DFU- Patient P2#1,DFU
+GSE134431_bulk,s25,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,0.06832363468539959,Sample20_P2#03,DFU- Patient P2#3,DFU
+GSE134431_bulk,s27,Non-Healer,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,0.28898966058268527,Sample22_P2#21,DFU- Patient P2#21,DFU
+GSE134431_bulk,s29,DFS,GSE134431_bulk_all_sample_z,bulk z-scored across all GSE134431 samples,z_mean_balance,remove_top15_each_direction,15,15,15,-1.130406953499845,Sample01_DFS11,Diabetic foot skin- Donor #11,DFS
+GSE134431_bulk,s07,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,-2.6501362725517015,Sample02_DFS20,Diabetic foot skin- Donor #20,DFS
+GSE134431_bulk,s08,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,-3.217574129900563,Sample03_DFS21,Diabetic foot skin- Donor #21,DFS
+GSE134431_bulk,s09,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,0.38880641276756356,Sample04_DFS31,Diabetic foot skin- Donor #31,DFS
+GSE134431_bulk,s10,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,-1.7267628374253827,Sample05_DFS32,Diabetic foot skin- Donor #32,DFS
+GSE134431_bulk,s11,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,-1.8828635765270787,Sample06_DFS34,Diabetic foot skin- Donor #34,DFS
+GSE134431_bulk,s12,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,-4.004704764957083,Sample07_DFS37,Diabetic foot skin- Donor #37,DFS
+GSE134431_bulk,s13,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,-2.2225638821115283,Sample08_DFS39,Diabetic foot skin- Donor #39,DFS
+GSE134431_bulk,s14,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,-0.364044852386788,Sample09_UM#7W4,DFU- Patient UM#7Week4,DFU
+GSE134431_bulk,s15,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,1.0133781543988984,Sample10_UM#8W4,DFU- Patient UM#8Week4,DFU
+GSE134431_bulk,s16,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,1.4968230968593257,Sample11_UM#15W0,DFU- Patient UM#15Week0,DFU
+GSE134431_bulk,s17,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,-0.4213560492489527,Sample12_UM#23W0,DFU- Patient UM#23Week0,DFU
+GSE134431_bulk,s18,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,0.9340531051451191,Sample13_UM#24W0,DFU- Patient UM#24Week0,DFU
+GSE134431_bulk,s19,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,-0.09489237301321879,Sample14_UM#30W4,DFU- Patient UM#30Week4,DFU
+GSE134431_bulk,s20,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,0.17055568340640415,Sample15_P2#13,DFU- Patient P2#13,DFU
+GSE134431_bulk,s21,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,-0.9116167776795563,Sample16_UM#27W4,DFU- Patient UM#27Week4,DFU
+GSE134431_bulk,s22,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,-0.8919722386090057,Sample17_UM#28W4,DFU- Patient UM#28Week4,DFU
+GSE134431_bulk,s23,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,0.2992210949041326,Sample18_UM#31W4,DFU- Patient UM#31Week4,DFU
+GSE134431_bulk,s24,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,-0.6928024522171623,Sample19_P2#01,DFU- Patient P2#1,DFU
+GSE134431_bulk,s25,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,-0.28178018962523876,Sample20_P2#03,DFU- Patient P2#3,DFU
+GSE134431_bulk,s27,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,-0.25556620193395857,Sample22_P2#21,DFU- Patient P2#21,DFU
+GSE134431_bulk,s29,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,full,0,30,30,-3.693450143082767,Sample01_DFS11,Diabetic foot skin- Donor #11,DFS
+GSE134431_bulk,s07,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,-2.7877861576961784,Sample02_DFS20,Diabetic foot skin- Donor #20,DFS
+GSE134431_bulk,s08,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,-3.3937936547679026,Sample03_DFS21,Diabetic foot skin- Donor #21,DFS
+GSE134431_bulk,s09,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,0.3688284331328875,Sample04_DFS31,Diabetic foot skin- Donor #31,DFS
+GSE134431_bulk,s10,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,-1.6702949522366437,Sample05_DFS32,Diabetic foot skin- Donor #32,DFS
+GSE134431_bulk,s11,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,-2.1129365431468883,Sample06_DFS34,Diabetic foot skin- Donor #34,DFS
+GSE134431_bulk,s12,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,-4.136754678289458,Sample07_DFS37,Diabetic foot skin- Donor #37,DFS
+GSE134431_bulk,s13,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,-2.4737295489815274,Sample08_DFS39,Diabetic foot skin- Donor #39,DFS
+GSE134431_bulk,s14,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,-0.4307507646749524,Sample09_UM#7W4,DFU- Patient UM#7Week4,DFU
+GSE134431_bulk,s15,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,0.9964224797510128,Sample10_UM#8W4,DFU- Patient UM#8Week4,DFU
+GSE134431_bulk,s16,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,1.4794002377157718,Sample11_UM#15W0,DFU- Patient UM#15Week0,DFU
+GSE134431_bulk,s17,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,-0.3737277707523873,Sample12_UM#23W0,DFU- Patient UM#23Week0,DFU
+GSE134431_bulk,s18,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,0.9515236126347473,Sample13_UM#24W0,DFU- Patient UM#24Week0,DFU
+GSE134431_bulk,s19,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,-0.041246215240654915,Sample14_UM#30W4,DFU- Patient UM#30Week4,DFU
+GSE134431_bulk,s20,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,0.11701724104002154,Sample15_P2#13,DFU- Patient P2#13,DFU
+GSE134431_bulk,s21,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,-0.8861157442433173,Sample16_UM#27W4,DFU- Patient UM#27Week4,DFU
+GSE134431_bulk,s22,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,-0.8478297457633093,Sample17_UM#28W4,DFU- Patient UM#28Week4,DFU
+GSE134431_bulk,s23,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,0.33852436838731914,Sample18_UM#31W4,DFU- Patient UM#31Week4,DFU
+GSE134431_bulk,s24,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,-0.694250097190302,Sample19_P2#01,DFU- Patient P2#1,DFU
+GSE134431_bulk,s25,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,-0.3223436463861365,Sample20_P2#03,DFU- Patient P2#3,DFU
+GSE134431_bulk,s27,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,-0.28662395527781315,Sample22_P2#21,DFU- Patient P2#21,DFU
+GSE134431_bulk,s29,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top5_each_direction,5,25,25,-4.0882356852445785,Sample01_DFS11,Diabetic foot skin- Donor #11,DFS
+GSE134431_bulk,s07,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,-1.9973888490307659,Sample02_DFS20,Diabetic foot skin- Donor #20,DFS
+GSE134431_bulk,s08,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,-2.260591185098475,Sample03_DFS21,Diabetic foot skin- Donor #21,DFS
+GSE134431_bulk,s09,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,0.4672220599899908,Sample04_DFS31,Diabetic foot skin- Donor #31,DFS
+GSE134431_bulk,s10,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,-1.3219642377852976,Sample05_DFS32,Diabetic foot skin- Donor #32,DFS
+GSE134431_bulk,s11,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,-0.8916314565645513,Sample06_DFS34,Diabetic foot skin- Donor #34,DFS
+GSE134431_bulk,s12,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,-2.7622562029416295,Sample07_DFS37,Diabetic foot skin- Donor #37,DFS
+GSE134431_bulk,s13,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,-1.7614829819356004,Sample08_DFS39,Diabetic foot skin- Donor #39,DFS
+GSE134431_bulk,s14,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,-0.39950164994152304,Sample09_UM#7W4,DFU- Patient UM#7Week4,DFU
+GSE134431_bulk,s15,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,0.8183350444641952,Sample10_UM#8W4,DFU- Patient UM#8Week4,DFU
+GSE134431_bulk,s16,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,1.336471089333607,Sample11_UM#15W0,DFU- Patient UM#15Week0,DFU
+GSE134431_bulk,s17,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,-0.4931590152484272,Sample12_UM#23W0,DFU- Patient UM#23Week0,DFU
+GSE134431_bulk,s18,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,1.058251464848633,Sample13_UM#24W0,DFU- Patient UM#24Week0,DFU
+GSE134431_bulk,s19,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,-0.08571959646902029,Sample14_UM#30W4,DFU- Patient UM#30Week4,DFU
+GSE134431_bulk,s20,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,0.27241815164043637,Sample15_P2#13,DFU- Patient P2#13,DFU
+GSE134431_bulk,s21,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,-0.7432962112458333,Sample16_UM#27W4,DFU- Patient UM#27Week4,DFU
+GSE134431_bulk,s22,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,-0.8142245311289529,Sample17_UM#28W4,DFU- Patient UM#28Week4,DFU
+GSE134431_bulk,s23,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,0.1897695200659194,Sample18_UM#31W4,DFU- Patient UM#31Week4,DFU
+GSE134431_bulk,s24,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,-0.5587685565567609,Sample19_P2#01,DFU- Patient P2#1,DFU
+GSE134431_bulk,s25,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,-0.2930403570875199,Sample20_P2#03,DFU- Patient P2#3,DFU
+GSE134431_bulk,s27,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,-0.2875353526747534,Sample22_P2#21,DFU- Patient P2#21,DFU
+GSE134431_bulk,s29,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top10_each_direction,10,20,20,-2.2933591759532934,Sample01_DFS11,Diabetic foot skin- Donor #11,DFS
+GSE134431_bulk,s07,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,-2.014226763844566,Sample02_DFS20,Diabetic foot skin- Donor #20,DFS
+GSE134431_bulk,s08,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,-2.0597264340322137,Sample03_DFS21,Diabetic foot skin- Donor #21,DFS
+GSE134431_bulk,s09,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,0.27511834246749733,Sample04_DFS31,Diabetic foot skin- Donor #31,DFS
+GSE134431_bulk,s10,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,-1.6275179315797808,Sample05_DFS32,Diabetic foot skin- Donor #32,DFS
+GSE134431_bulk,s11,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,-1.3885115142418276,Sample06_DFS34,Diabetic foot skin- Donor #34,DFS
+GSE134431_bulk,s12,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,-2.661180397666299,Sample07_DFS37,Diabetic foot skin- Donor #37,DFS
+GSE134431_bulk,s13,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,-1.6656290364746227,Sample08_DFS39,Diabetic foot skin- Donor #39,DFS
+GSE134431_bulk,s14,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,-0.3999667761388377,Sample09_UM#7W4,DFU- Patient UM#7Week4,DFU
+GSE134431_bulk,s15,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,0.8359936618307325,Sample10_UM#8W4,DFU- Patient UM#8Week4,DFU
+GSE134431_bulk,s16,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,1.3075798619456884,Sample11_UM#15W0,DFU- Patient UM#15Week0,DFU
+GSE134431_bulk,s17,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,-0.3501707413542922,Sample12_UM#23W0,DFU- Patient UM#23Week0,DFU
+GSE134431_bulk,s18,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,0.9609767085437981,Sample13_UM#24W0,DFU- Patient UM#24Week0,DFU
+GSE134431_bulk,s19,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,-0.0986171535729955,Sample14_UM#30W4,DFU- Patient UM#30Week4,DFU
+GSE134431_bulk,s20,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,0.09395010320469244,Sample15_P2#13,DFU- Patient P2#13,DFU
+GSE134431_bulk,s21,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,-0.6734134836705679,Sample16_UM#27W4,DFU- Patient UM#27Week4,DFU
+GSE134431_bulk,s22,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,-0.6505373291322297,Sample17_UM#28W4,DFU- Patient UM#28Week4,DFU
+GSE134431_bulk,s23,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,0.2619427324660484,Sample18_UM#31W4,DFU- Patient UM#31Week4,DFU
+GSE134431_bulk,s24,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,-0.5311858723663059,Sample19_P2#01,DFU- Patient P2#1,DFU
+GSE134431_bulk,s25,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,-0.26129871539481975,Sample20_P2#03,DFU- Patient P2#3,DFU
+GSE134431_bulk,s27,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,-0.49525299636091036,Sample22_P2#21,DFU- Patient P2#21,DFU
+GSE134431_bulk,s29,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,z_mean_balance,remove_top15_each_direction,15,15,15,-2.2811100483346025,Sample01_DFS11,Diabetic foot skin- Donor #11,DFS
+GSE134431_bulk,s07,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,-0.3028249496502329,Sample02_DFS20,Diabetic foot skin- Donor #20,DFS
+GSE134431_bulk,s08,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,-0.29574023095348734,Sample03_DFS21,Diabetic foot skin- Donor #21,DFS
+GSE134431_bulk,s09,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,0.03600812746535109,Sample04_DFS31,Diabetic foot skin- Donor #31,DFS
+GSE134431_bulk,s10,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,-0.21943083908333633,Sample05_DFS32,Diabetic foot skin- Donor #32,DFS
+GSE134431_bulk,s11,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,-0.08916496847925826,Sample06_DFS34,Diabetic foot skin- Donor #34,DFS
+GSE134431_bulk,s12,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,-0.35452849975569933,Sample07_DFS37,Diabetic foot skin- Donor #37,DFS
+GSE134431_bulk,s13,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,-0.2241005565287857,Sample08_DFS39,Diabetic foot skin- Donor #39,DFS
+GSE134431_bulk,s14,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,-0.21440122507835507,Sample09_UM#7W4,DFU- Patient UM#7Week4,DFU
+GSE134431_bulk,s15,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,0.06800316994982925,Sample10_UM#8W4,DFU- Patient UM#8Week4,DFU
+GSE134431_bulk,s16,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,0.11389593984245583,Sample11_UM#15W0,DFU- Patient UM#15Week0,DFU
+GSE134431_bulk,s17,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,-0.18052745105049295,Sample12_UM#23W0,DFU- Patient UM#23Week0,DFU
+GSE134431_bulk,s18,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,0.05165111484513707,Sample13_UM#24W0,DFU- Patient UM#24Week0,DFU
+GSE134431_bulk,s19,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,-0.07778830455352548,Sample14_UM#30W4,DFU- Patient UM#30Week4,DFU
+GSE134431_bulk,s20,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,-0.01382801234612041,Sample15_P2#13,DFU- Patient P2#13,DFU
+GSE134431_bulk,s21,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,-0.21651651114845122,Sample16_UM#27W4,DFU- Patient UM#27Week4,DFU
+GSE134431_bulk,s22,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,-0.23583652115881942,Sample17_UM#28W4,DFU- Patient UM#28Week4,DFU
+GSE134431_bulk,s23,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,-0.13282328125558618,Sample18_UM#31W4,DFU- Patient UM#31Week4,DFU
+GSE134431_bulk,s24,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,-0.2428116024930581,Sample19_P2#01,DFU- Patient P2#1,DFU
+GSE134431_bulk,s25,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,-0.12655845935671467,Sample20_P2#03,DFU- Patient P2#3,DFU
+GSE134431_bulk,s27,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,-0.05278085636313823,Sample22_P2#21,DFU- Patient P2#21,DFU
+GSE134431_bulk,s29,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,full,0,30,30,-0.2409704098292278,Sample01_DFS11,Diabetic foot skin- Donor #11,DFS
+GSE134431_bulk,s07,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,-0.288937828465196,Sample02_DFS20,Diabetic foot skin- Donor #20,DFS
+GSE134431_bulk,s08,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,-0.2760137285045225,Sample03_DFS21,Diabetic foot skin- Donor #21,DFS
+GSE134431_bulk,s09,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,0.026492438597118584,Sample04_DFS31,Diabetic foot skin- Donor #31,DFS
+GSE134431_bulk,s10,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,-0.21123091773622676,Sample05_DFS32,Diabetic foot skin- Donor #32,DFS
+GSE134431_bulk,s11,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,-0.08939401523005974,Sample06_DFS34,Diabetic foot skin- Donor #34,DFS
+GSE134431_bulk,s12,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,-0.3309248864895784,Sample07_DFS37,Diabetic foot skin- Donor #37,DFS
+GSE134431_bulk,s13,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,-0.21919988559579573,Sample08_DFS39,Diabetic foot skin- Donor #39,DFS
+GSE134431_bulk,s14,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,-0.20714239748310748,Sample09_UM#7W4,DFU- Patient UM#7Week4,DFU
+GSE134431_bulk,s15,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,0.05975331593436062,Sample10_UM#8W4,DFU- Patient UM#8Week4,DFU
+GSE134431_bulk,s16,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,0.10736906081298492,Sample11_UM#15W0,DFU- Patient UM#15Week0,DFU
+GSE134431_bulk,s17,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,-0.16372671695684815,Sample12_UM#23W0,DFU- Patient UM#23Week0,DFU
+GSE134431_bulk,s18,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,0.04586250044689144,Sample13_UM#24W0,DFU- Patient UM#24Week0,DFU
+GSE134431_bulk,s19,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,-0.07575417396589335,Sample14_UM#30W4,DFU- Patient UM#30Week4,DFU
+GSE134431_bulk,s20,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,-0.027127381931285943,Sample15_P2#13,DFU- Patient P2#13,DFU
+GSE134431_bulk,s21,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,-0.200789389010046,Sample16_UM#27W4,DFU- Patient UM#27Week4,DFU
+GSE134431_bulk,s22,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,-0.21751313860784388,Sample17_UM#28W4,DFU- Patient UM#28Week4,DFU
+GSE134431_bulk,s23,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,-0.12032247685102432,Sample18_UM#31W4,DFU- Patient UM#31Week4,DFU
+GSE134431_bulk,s24,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,-0.21993135747738723,Sample19_P2#01,DFU- Patient P2#1,DFU
+GSE134431_bulk,s25,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,-0.1309012906224304,Sample20_P2#03,DFU- Patient P2#3,DFU
+GSE134431_bulk,s27,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,-0.05684673411747876,Sample22_P2#21,DFU- Patient P2#21,DFU
+GSE134431_bulk,s29,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top5_each_direction,5,25,25,-0.2263372778949626,Sample01_DFS11,Diabetic foot skin- Donor #11,DFS
+GSE134431_bulk,s07,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,-0.3150959922777161,Sample02_DFS20,Diabetic foot skin- Donor #20,DFS
+GSE134431_bulk,s08,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,-0.30261163347753023,Sample03_DFS21,Diabetic foot skin- Donor #21,DFS
+GSE134431_bulk,s09,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,0.0063279825533589795,Sample04_DFS31,Diabetic foot skin- Donor #31,DFS
+GSE134431_bulk,s10,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,-0.23035465303349906,Sample05_DFS32,Diabetic foot skin- Donor #32,DFS
+GSE134431_bulk,s11,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,-0.08448929248149861,Sample06_DFS34,Diabetic foot skin- Donor #34,DFS
+GSE134431_bulk,s12,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,-0.34850827642915877,Sample07_DFS37,Diabetic foot skin- Donor #37,DFS
+GSE134431_bulk,s13,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,-0.27090736834578666,Sample08_DFS39,Diabetic foot skin- Donor #39,DFS
+GSE134431_bulk,s14,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,-0.2168102677773408,Sample09_UM#7W4,DFU- Patient UM#7Week4,DFU
+GSE134431_bulk,s15,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,0.046371241643130445,Sample10_UM#8W4,DFU- Patient UM#8Week4,DFU
+GSE134431_bulk,s16,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,0.08967948947123794,Sample11_UM#15W0,DFU- Patient UM#15Week0,DFU
+GSE134431_bulk,s17,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,-0.17616191770047562,Sample12_UM#23W0,DFU- Patient UM#23Week0,DFU
+GSE134431_bulk,s18,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,0.04791659218476296,Sample13_UM#24W0,DFU- Patient UM#24Week0,DFU
+GSE134431_bulk,s19,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,-0.08227986128490228,Sample14_UM#30W4,DFU- Patient UM#30Week4,DFU
+GSE134431_bulk,s20,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,-0.02002431089342538,Sample15_P2#13,DFU- Patient P2#13,DFU
+GSE134431_bulk,s21,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,-0.2132682063565835,Sample16_UM#27W4,DFU- Patient UM#27Week4,DFU
+GSE134431_bulk,s22,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,-0.23374030245611516,Sample17_UM#28W4,DFU- Patient UM#28Week4,DFU
+GSE134431_bulk,s23,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,-0.12331432555146382,Sample18_UM#31W4,DFU- Patient UM#31Week4,DFU
+GSE134431_bulk,s24,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,-0.22256086661184804,Sample19_P2#01,DFU- Patient P2#1,DFU
+GSE134431_bulk,s25,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,-0.1374423510063995,Sample20_P2#03,DFU- Patient P2#3,DFU
+GSE134431_bulk,s27,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,-0.05094115333738536,Sample22_P2#21,DFU- Patient P2#21,DFU
+GSE134431_bulk,s29,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top10_each_direction,10,20,20,-0.2536519967108791,Sample01_DFS11,Diabetic foot skin- Donor #11,DFS
+GSE134431_bulk,s07,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,-0.27963605162489713,Sample02_DFS20,Diabetic foot skin- Donor #20,DFS
+GSE134431_bulk,s08,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,-0.25884427919392705,Sample03_DFS21,Diabetic foot skin- Donor #21,DFS
+GSE134431_bulk,s09,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,0.03754602981659583,Sample04_DFS31,Diabetic foot skin- Donor #31,DFS
+GSE134431_bulk,s10,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,-0.21337933335716758,Sample05_DFS32,Diabetic foot skin- Donor #32,DFS
+GSE134431_bulk,s11,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,-0.05227080428539088,Sample06_DFS34,Diabetic foot skin- Donor #34,DFS
+GSE134431_bulk,s12,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,-0.29978668382729723,Sample07_DFS37,Diabetic foot skin- Donor #37,DFS
+GSE134431_bulk,s13,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,-0.23187825485919938,Sample08_DFS39,Diabetic foot skin- Donor #39,DFS
+GSE134431_bulk,s14,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,-0.16264226043640428,Sample09_UM#7W4,DFU- Patient UM#7Week4,DFU
+GSE134431_bulk,s15,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,0.0722557887335693,Sample10_UM#8W4,DFU- Patient UM#8Week4,DFU
+GSE134431_bulk,s16,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,0.10996031604161449,Sample11_UM#15W0,DFU- Patient UM#15Week0,DFU
+GSE134431_bulk,s17,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,-0.10879005636790495,Sample12_UM#23W0,DFU- Patient UM#23Week0,DFU
+GSE134431_bulk,s18,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,0.06851262617234499,Sample13_UM#24W0,DFU- Patient UM#24Week0,DFU
+GSE134431_bulk,s19,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,-0.043574893043986096,Sample14_UM#30W4,DFU- Patient UM#30Week4,DFU
+GSE134431_bulk,s20,Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,0.016626744366188828,Sample15_P2#13,DFU- Patient P2#13,DFU
+GSE134431_bulk,s21,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,-0.19838999916580258,Sample16_UM#27W4,DFU- Patient UM#27Week4,DFU
+GSE134431_bulk,s22,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,-0.20525901826892134,Sample17_UM#28W4,DFU- Patient UM#28Week4,DFU
+GSE134431_bulk,s23,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,-0.07574750038730599,Sample18_UM#31W4,DFU- Patient UM#31Week4,DFU
+GSE134431_bulk,s24,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,-0.17138822351721433,Sample19_P2#01,DFU- Patient P2#1,DFU
+GSE134431_bulk,s25,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,-0.0950138834268826,Sample20_P2#03,DFU- Patient P2#3,DFU
+GSE134431_bulk,s27,Non-Healer,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,-0.00655679096206796,Sample22_P2#21,DFU- Patient P2#21,DFU
+GSE134431_bulk,s29,DFS,GSE134431_bulk_outcome_only_z,bulk outcome-only scoring context,rank_balance,remove_top15_each_direction,15,15,15,-0.2171153456556194,Sample01_DFS11,Diabetic foot skin- Donor #11,DFS

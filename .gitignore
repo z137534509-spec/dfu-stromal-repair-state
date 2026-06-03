@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Large public raw data should be downloaded by users from GEO or source repositories.
+data_source_audit_20260603/downloads/*
+!data_source_audit_20260603/downloads/README.md
+
+# Local environments
+.venv/
+venv/
+env/
+

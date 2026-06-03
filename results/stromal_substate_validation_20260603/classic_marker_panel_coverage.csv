@@ -1,0 +1,7 @@
+panel,n_panel_genes,n_genes_present,genes_present,genes_missing
+classic_wound_activation,10,10,POSTN;FN1;TNC;COMP;THBS1;THBS2;FAP;MMP2;MMP13;TIMP1,
+classic_homeostatic_universal,8,8,PI16;DPT;CD34;APOD;CFD;DCN;LUM;CXCL14,
+classic_myofibroblast,6,6,ACTA2;TAGLN;MYL9;TPM2;CNN1;MYH11,
+classic_pericyte_like,5,5,RGS5;NOTCH3;PDGFRB;MCAM;CSPG4,
+classic_chemokine_stromal,7,7,CCL2;CXCL12;CXCL14;CCL11;IL6;CXCL8;CXCL1,
+classic_proliferative,5,5,MKI67;TOP2A;PCNA;CCNB1;UBE2C,
