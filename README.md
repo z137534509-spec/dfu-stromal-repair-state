@@ -31,7 +31,7 @@ Focused HGF/MET and ligand-receptor analyses are included only as boundary analy
 - `tables/`: current manuscript table drafts.
 - `supplementary/`: supplementary table workbook and sheet index for reviewer-side checks.
 - `docs/`: data availability notes, analysis overview, and upload instructions.
-- `data_source_audit_20260603/downloads/`: placeholder for public raw data downloads. Large raw files are not tracked by git.
+- `data_source_audit_20260603/downloads/`: reserved location for public raw data downloads. Large raw files are not tracked by git.
 
 ## Main Results
 
